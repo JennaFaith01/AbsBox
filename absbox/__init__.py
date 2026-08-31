@@ -12,7 +12,7 @@ from .local.cmp import compResult,compDf
 from .local.china import 信贷ABS, SPV
 from .local.generic import Generic
 from .deal import mkDeal, mkDealsBy, setDealsBy, prodDealsBy, setAssumpsBy, prodAssumpsBy
-from .local.analytics import run_yield_table, flow_by_scenario, runYieldTable
+from .local.analytics import run_yield_table, flow_by_scenario, runYieldTable, comparePricingByScenario, compare_pricing_by_scenario
 from .validation import *
 from .local.chart import viz
 from .local.cf import readBondsCf,readToCf,readFeesCf,readAccsCf,readPoolsCf,readFlowsByScenarios,readMultiFlowsByScenarios,readFieldsByScenarios
